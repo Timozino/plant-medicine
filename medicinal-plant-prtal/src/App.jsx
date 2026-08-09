@@ -4,7 +4,7 @@ import {
   useCallback,
 } from "react";
 
-import "./styles/plantmed.css";
+import "./styles/plantMed.css";
 
 import PlantCard from "./components/PlantCard";
 import RemedyPanel from "./components/RemedyPanel";
